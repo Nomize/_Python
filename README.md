@@ -36,17 +36,17 @@ I also made a GamingPhone class that inherits from Smartphone.
 It overrides the install_app() method to behave differently (this is polymorphism).
 
 Example Output:
-Apple iPhone 14 is now ON.
-Installed WhatsApp. Remaining storage: 62 GB.
-Device: Apple iPhone 14 — On
-Owner: Aisha, Battery: 95%, Storage: 62GB, Apps: WhatsApp
+Apple iPhone 16 is now ON.
+Installed WhatsApp. Remaining storage: 254 GB.
+Device: Apple iPhone 16 — On
+Owner: Nomize, Battery: 95%, Storage: 254GB, Apps: WhatsApp
 ------
 ASUS ROG Phone 6 is now ON.
 Installing heavy game Call of Duty with extra cooling...
 Installed Call of Duty. Remaining storage: 123 GB.
 ASUS ROG Phone 6 charged to 90%.
 Device: ASUS ROG Phone 6 — On
-Owner: Tunde, Battery: 90%, Storage: 123GB, Apps: Call of Duty
+Owner: John, Battery: 90%, Storage: 123GB, Apps: Call of Duty
 Cooling System: Vapor Chamber
 
 📌 Activity 2: Polymorphism Challenge
